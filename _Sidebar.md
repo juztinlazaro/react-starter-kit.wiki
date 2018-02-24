@@ -1,5 +1,4 @@
 1. [[Home | https://github.com/Ubidy/Ubidy_ReactStarterKit/wiki]]
-1. [[ Application development | https://github.com/Ubidy/Ubidy_ReactStarterKit/wiki/Application-development-and-versioning ]]
 1. [[ IDE SET UP | https://github.com/Ubidy/Ubidy_ReactStarterKit/wiki/IDE-set-up ]]
 1. [[ ESLINT SET UP | https://github.com/Ubidy/Ubidy_ReactStarterKit/wiki/ESLINT-SET-UP ]]
 1. [[Dependencies  | https://github.com/Ubidy/Ubidy_ReactStarterKit/wiki/Dependencies ]]
