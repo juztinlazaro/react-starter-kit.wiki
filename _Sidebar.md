@@ -1,4 +1,5 @@
 1. [[Home | https://github.com/juztinlazaro/react-starter-kit/wiki]]
+1. [[ Manage git | https://github.com/juztinlazaro/react-starter-kit/wiki/IDE-set-up ]]
 1. [[ IDE SET UP | https://github.com/juztinlazaro/react-starter-kit/wiki/IDE-set-up ]]
 1. [[ IDE SNIPPETS | https://github.com/juztinlazaro/react-starter-kit/wiki/Snippet ]]
 1. [[ ESLINT SET UP | https://github.com/juztinlazaro/react-starter-kit/wiki/ESLINT-SET-UP ]]
