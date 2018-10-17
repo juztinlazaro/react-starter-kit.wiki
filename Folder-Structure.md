@@ -15,6 +15,8 @@
        - partials
          -- variables -> all about branding, example color scheme, font or etc.
          -- global -> global styles example: .text-primary { ... }
+         -- utils
+         -- helpers
 
        - styles.scss
          -- css root file.
