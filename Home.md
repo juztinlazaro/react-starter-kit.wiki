@@ -5,4 +5,5 @@ Will update the documentation about
 1. react hooks
 2. about new good practice 
 3. optimization. 
+4. Good practices of [clean code](https://x-team.com/blog/principles-clean-code/)
 
