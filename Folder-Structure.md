@@ -12,11 +12,9 @@
        ```
        - components
          -- usable styles
-            -- unit test
 
        - modules
          -- Pages or modules styles
-            -- unit test
 
        - partials
          -- variables -> all about branding, example color scheme, font or etc.
